@@ -43,6 +43,7 @@
 ## Пункт №2. Разработка вариантов использования
 ### Диаграммы прецедентов для всех ролей
 -------------------------------------------------
+<img src="/SoftwareArchDesign/diagrams/1.png">
 [[https://github.com/VasilyShaytan/SoftwareArchDesign/diagrams/1.png]]
 ![Alt attribute text Here](SoftwareArchDesign/diagrams/1.png)
 ### Подробное текстовое описание всех вариантов использования с альтернативами
