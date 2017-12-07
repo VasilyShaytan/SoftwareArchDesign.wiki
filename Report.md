@@ -130,8 +130,19 @@
   * * getStatusMOrder() - возвращает статус подтверждения менеджером
   * * getStatusPPayOrder() - возвращает статус предоплаты
   * * getStatusFullPayOrder() - возвращает статус полной оплаты заказа
+* Класс ManagerOrder - класс, определяющий заказ менеджера. Аналогичен классу ClientOrder
+* Класс Order- класс, определяющий товары в заказе
+  * * getOrderId() - возвращает orderId 
+  * * getClientOrderId() - возвращает id заказа клиента
+  * * getProductId() - возвращает id товара в заказе
+  * * getProductCount() - возвращает количество этого товара 
 * Класс ProductInStock - класс, 
-    
+  * * getProductId() - возвращает id товара
+  * * getProductName() - возвращает имя товара
+  * * getProductCount() - возвращает количество товара на складе
+  * * getProductPrice() - возвращает цену этого товара
+  * * setProductCount(int productCount) - метод, который устанавливает количество товара
+  * * subProductCount(int count) - метод для вычитания кол-ва товара, которое было заказано     
 
 
 
