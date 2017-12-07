@@ -43,10 +43,8 @@
 ## Пункт №2. Разработка вариантов использования
 ### Диаграммы прецедентов для всех ролей
 -------------------------------------------------
-![Image alt](https://github.com/VasilyShaytan/SoftwareArchDesign/raw/master/diagrams/1.png)
-<img src="/SoftwareArchDesign/diagrams/1.png">
-[[https://github.com/VasilyShaytan/SoftwareArchDesign/diagrams/1.png]]
-![Alt attribute text Here](SoftwareArchDesign/diagrams/1.png)
+![role](https://github.com/VasilyShaytan/SoftwareArchDesign/raw/master/diagrams/1.png)
+
 ### Подробное текстовое описание всех вариантов использования с альтернативами
 #### Процесс оформления клиентом нового заказа
 1. Клиент заходит в систему и просматривает каталог всех имеющихся товаров. Про каждый товар имеется описание о имеющемся количестве на складе менеджера и цене за единицу товара<br/>
@@ -89,20 +87,19 @@
 ## Пункт №3. Разработка статической объектной модели предметной области
 ### Моделирование предметной области при помощи диаграммы классов
 ### Диаграмма классов
-https://go.gliffy.com/go/publish/11901272
-https://www.gliffy.com/go/share/s5a7eev4xejnkwg1iu9o
+![class](https://github.com/VasilyShaytan/SoftwareArchDesign/raw/master/diagrams/2.png)
 
 ## Пункт №4. Разработка динамической объектной модели предметной области
 ### Моделирование предметной области при помощи диаграмм последовательностей
 ### Диаграммы последовательностей.
 Диаграмма основных функций создания (товара, заказа, платежа)<br/>
-https://www.gliffy.com/go/share/sf5oqwkw2qmttyiksqfn
+![an1](https://github.com/VasilyShaytan/SoftwareArchDesign/raw/master/diagrams/3.1.png)
 
 Диаграмма функция создания и оформления заказов<br/>
-https://www.gliffy.com/go/share/s66k02ttuqwyp5onwq10
+![an2](https://github.com/VasilyShaytan/SoftwareArchDesign/raw/master/diagrams/3.2.png)
 
 Диаграмма функции предзаказа<br/>
-https://www.gliffy.com/go/share/slt8c7hloykqvwdpm5oc
+![an3](https://github.com/VasilyShaytan/SoftwareArchDesign/raw/master/diagrams/3.3.png)
 
 ## Пункт №5. Проектирование слоя бизнес-логики
 ### Сравнительный анализ и выбор архитектурного шаблона уровня бизнес-логики
