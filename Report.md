@@ -112,13 +112,19 @@
 
 Весь код бизнес-логики находится в пакете businesslogic. Ниже приведено описание всех классов, определяющих роли:
 * Класс Сlient - базовый класс, содержащий поля, присущие всем остальным типам пользователей:
-    * * int getUserId() - возвращает UserId пользователя
-    String getLogin() - возвращает логин
-    int getMoney() - возвращает текущий баланс пользователя
-    setMoney(int money) - устанавливает баланс
-    subMoney(int amount) - метод для снятия денег
-    addMoney(int amount) - метод для начисления денег
-
+  * * long getUserId() - возвращает userId пользователя
+  * * String getLogin() - возвращает login пользователя
+  * * String getPassword() - возвращает password пользователя
+  * * String getName() - возвращает имя пользователя
+  * * String getSurname() - возвращает фамилию пользователя
+  * * int getRoleId() - возвращает роль пользователя
+  * * int getMoney() - возвращает текущий баланс пользователя
+  * * setNewId(int newId) - устанавливает id
+  * * setMoney(int money) - устанавливает баланс
+  * * subMoney(int amount) - метод для снятия денег
+  * * addMoney(int amount) - метод для начисления денег
+ 
+    
 
 
 
