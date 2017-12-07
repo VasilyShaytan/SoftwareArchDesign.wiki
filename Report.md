@@ -123,7 +123,14 @@
   * * setMoney(int money) - устанавливает баланс
   * * subMoney(int amount) - метод для снятия денег
   * * addMoney(int amount) - метод для начисления денег
- 
+* Класс ClientOrder - класс, определяющий заказ клиента. 
+  * * getClientOrderId() - возвращает id заказа клиента
+  * * getUserId() - возвращает UserId
+  * * getAmount() - возвращает стоимость заказа
+  * * getStatusMOrder() - возвращает статус подтверждения менеджером
+  * * getStatusPPayOrder() - возвращает статус предоплаты
+  * * getStatusFullPayOrder() - возвращает статус полной оплаты заказа
+* Класс ProductInStock - класс, 
     
 
 
