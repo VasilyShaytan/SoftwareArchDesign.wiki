@@ -128,7 +128,9 @@
 * Хорошо подходит под паттерн "Модель предметной области"
 
 Далее для каждого класса бизнес-логики был написан свой преобразователь. 
-
+![preob](https://github.com/VasilyShaytan/SoftwareArchDesign/raw/master/diagrams/mapper.png)
+sd
+![bd](https://github.com/VasilyShaytan/SoftwareArchDesign/raw/master/diagrams/bd.png)
 ## Пункт №8. Реализация слоя источников данных
 ### Корректировка unit-тестов
 
